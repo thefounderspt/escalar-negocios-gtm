@@ -9,7 +9,7 @@ Metodologia do **Escalar Negócios**, empresa de educação empresarial de **Jo�
 Copia esta mensagem para o agente com acesso a ficheiros que já utilizas:
 
 ```text
-Prepara o meu projeto GTM a partir de https://github.com/jpmachado1189/escalar-negocios-gtm. Lê o SETUP.md, cria o espaço de trabalho local, configura o Coach GTM do Escalar Negócios e começa logo a orientar-me, na mesma conversa.
+Prepara o meu projeto GTM a partir de https://github.com/thefounderspt/escalar-negocios-gtm. Lê o SETUP.md, cria o espaço de trabalho local, configura o Coach GTM do Escalar Negócios e começa logo a orientar-me, na mesma conversa.
 ```
 
 O agente prepara uma pasta própria e começa por perguntar a empresa, o que vendes e o que queres testar. Se já tiveres um projeto instalado, retoma os registos existentes. Não precisas de instalar outro agente, criar uma conta nesta aplicação ou fornecer uma chave de API a este pacote. Continuas a usar a tua ferramenta e as respetivas condições de acesso.
